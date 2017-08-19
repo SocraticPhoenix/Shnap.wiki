@@ -7,7 +7,7 @@ Operator | Name | Arity | Precedence | Function
 \* | multiply | 2 | 90 | multiply
 / | divide | 2 | 90 | divide
 % | remainder | 2 | 90 | remainder
-+ | add | 2 | 85 | add
+\+ | add | 2 | 85 | add
 - | subtract | 2 | 85 | subtract
 << | left shift | 2 | 80 | shiftLeft
 \>\> | right shift | 2 | 80 | shiftRight
