@@ -21,9 +21,8 @@ Modules have different properties depending on what stage and path they are load
 ## Interpreter Flags
 Interpreter help message:
 ```
-Arguments:
-    <file>: The file(s)/script(s) to execute/compile
 Flags:
+    -arg: The file(s)/script(s) to execute/compile
     -natives: A semi-colon separated list of files to use as native builtins
     -prelib: A semi-colon separated list of files to use as prelibs
     -builtin: A semi-colon separated list of files to use as builtins
@@ -34,10 +33,12 @@ Flags:
     -exec: A name of a script to execute
     -reloadHome: If present, update the standard libraries
     -debug: If present, tracebacks will be considerably more detailed
+    -shell: If present, arg, exec and compile flags will be ignored and the Shnap shell will start
     -startScriptArgs: forces the remaining arguments to be used for the script, rather than the interpreter
 ```
-Interpreter arguments and flags:
-- <file> must always be the first argument, how it is used depends on the flags present:
+Interpreter flags:
+- If -shell is present, -arg, -compile, and -exec, and their related flags, will all be ignored, and the Shnap shell will start. If -shell is not present, -arg is required and:
+- <arg> is used differently depending on what flags are present:
  - If -compile is present:
   - <file> is the output directory
   - The value of -compile is the directory to compile
