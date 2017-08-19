@@ -1,3 +1,7 @@
+[**<-- Back**](scripts)&nbsp;|&nbsp;[**Next -->**](literal-values)
+
+------------
+
 Despite being dynamic, there are internally many types. Every native type is a sub-type of object, so the Shnap language treats them all the same.
 
 > Note: The 'identity' of an object is a hex string derived from it's storage in memory. It does not change for any object, but is always different for different objects.
