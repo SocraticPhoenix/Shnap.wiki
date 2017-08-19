@@ -8,7 +8,7 @@ Operator | Name | Arity | Precedence | Function
 / | divide | 2 | 90 | divide
 % | remainder | 2 | 90 | remainder
 \+ | add | 2 | 85 | add
-- | subtract | 2 | 85 | subtract
+\- | subtract | 2 | 85 | subtract
 << | left shift | 2 | 80 | shiftLeft
 \>\> | right shift | 2 | 80 | shiftRight
 <= | less than or equal | 2 | 75 | compareTo
