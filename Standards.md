@@ -1,3 +1,7 @@
+[**<-- Back**](objects,-functions,-and-object-generators)&nbsp;|&nbsp;[**Next -->**](learn-shnap)
+
+------------
+
 Due to the dynamic classless nature of Shnap, it is necessary to have standard fields that contractually do/are certain things. Below is a list of these fields.
 
 ## Conversion Functions
