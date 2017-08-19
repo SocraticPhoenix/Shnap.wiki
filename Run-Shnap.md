@@ -1,3 +1,3 @@
-# (Shnap Interpreter)[the-interpreter]
-# (Shnap Shell)[shell]
-# (Shnap Compilation)[compilation]
+# [Shnap Interpreter](the-interpreter)
+# [Shnap Shell](shell)
+# [Shnap Compilation](compilation)
