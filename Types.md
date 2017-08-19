@@ -18,6 +18,7 @@ Function | Params | Action
 -|-|-
 remove | index | removes the element at the given index, shrinking the array in the process. Returns void if the array does not contain the given index, else returns the value previously at the given index.
 insert | index | inserts the element at the given index, expanding the array in the process. Returns void if the array does not contain the given index, else returns the value previously at the given index, or void if no value was at the given index (if the index = the length).
+append | object | adds the given value to the end of the array, expanding the array in the process. Returns void.
 get | index | returns the element at the given index.
 set | index,object | sets the element at the given index to the given object.
 len | none | returns the length of the array.
@@ -25,7 +26,7 @@ contains | object | returns true if the array contains the given object, using =
 iterator | none | returns an iterator for the array.
 
 # String
-Strings are similar to arrays, but are immutable and represent a sequence of characters. They the following functions:
+Strings are similar to arrays, but are immutable and represent a sequence of characters. They have the following functions:
 
 Function | Params | Action
 -|-|-
@@ -46,7 +47,7 @@ A decimal number, represented in a string as the number itself.
 A integer unicode codepoint, represented in a string by the character itself.
 
 ### Boolean
-An integer valued 0 or 1, represented in a string as true or false.
+An integer valued 0 or 1, represented in a string as `true` or `false`
 
 # Absent
-Their are two absent types, null and void.
+Their are two absent types, `null` and `void`
