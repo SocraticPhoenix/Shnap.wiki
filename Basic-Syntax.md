@@ -55,7 +55,7 @@ This code will execute successfully, printing 1.
 The syntax for getting a is `<varname>` or `<object>.<varname>`.
 
 ### Setting a variable
-The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname> = <value>`. The value returned from this operation is <value>. Furthermore, any binary [operator](operators) can be placed directly before = to transform the expression to `<varname> = <varname> <op> <value>`. In this case, the value returned is <varname> <op> <value>.
+The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname> = <value>`. The value returned from this operation is `<value>`. Furthermore, any binary [operator](operators) can be placed directly before `=` to transform the expression to `<varname> = <varname> <op> <value>`. In this case, the value returned is `<varname> <op> <value>`.
 
 # Examples:
 ```
