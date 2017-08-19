@@ -4,7 +4,7 @@ Operator | Name | Arity | Precedence | Function
 ! | logical not | 1 | 100 | not
 ~ | bitwise not | 1 | 100 | bnot
 ** | raise | 2 | 95 | pow
-* | multiply | 2 | 90 | multiply
+\* | multiply | 2 | 90 | multiply
 / | divide | 2 | 90 | divide
 % | remainder | 2 | 90 | remainder
 + | add | 2 | 85 | add
