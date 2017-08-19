@@ -1,7 +1,7 @@
 ## Shnap Environment
 Shnap has a home directory it uses to store the standard lib. This directory is defined by the environment variable SHNAP_HOME. If SHNAP_HOME is not set, the home directory defaults to `user home/.shnap`. The location of user home changes depending on the operating system, but, for example, on windows it is `C:/users/<username>`. If the shnap home directory does not exist, the interpreter will create it and extract the standard libraries to it.
 
-When a the Shnap interpreter is initialized to execute a script, it goes through multiple loading stages.
+When the Shnap interpreter is initialized to execute a script, it goes through multiple loading stages.
 > When a "path" is mentioned below, it means a list of directories that are used for searching for Shnap scripts/modules. The lookup algorithm recognizes three file types, .shnap, .cshnap, and .sar (see compilation TODO: CREATE PAGE AND LINK for more details). Each directory is treated as a root package with .shnap and .cshnap modules inside it. Each directory is also recursively searched for .sar files, which are each individually treated as a root package, with compressed .shnap or .cshnap modules inside them. Modules in the file tree, as opposed to a .sar file, are prioritized of the modules located in .sar files. The order of modules searched in the file tree (and the .sar files) is undefined and should not be relied upon.
 The loading stages of the interpreter are:
 - NATIVES: during the native loading stage, *all* modules available in the native path are loaded. Every module loaded during this stage is marked as a native module.
