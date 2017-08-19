@@ -1,3 +1,7 @@
+[**<-- Back**](operators)&nbsp;|&nbsp;[**Next -->**](builtins)
+
+------------
+
 # Whitespace and Statement Separation
 Shnap has an incredibly flexible syntax, which is, in a large part, due to it's treatment of whitespace. Shnap treats all whitespace the same - it makes no distinction between spaces and tabs and newlines. Furthermore, the parser is pretty smart, so most of the time it understands what you're trying to do... but in the rare case that it doesn't, appending a `;` to the end of a statement will force the parser to stop reading it. For example, the one case I can think of where this treatment of whitespace is a problem is shown below:
 ```
