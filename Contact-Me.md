@@ -1,0 +1,1 @@
+If you have discovered a bug, please [open an issue](https://github.com/ShnapLang/Shnap/issues/new). If you have any questions, feel free to email me at socraticphoenix@gmail.com.
