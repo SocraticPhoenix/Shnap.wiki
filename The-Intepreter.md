@@ -38,7 +38,7 @@ Flags:
 ```
 Interpreter flags:
 - If -shell is present, -arg, -compile, and -exec, and their related flags, will all be ignored, and the Shnap shell will start. If -shell is not present, -arg is required and:
-- <arg> is used differently depending on what flags are present:
+- -arg is used differently depending on what flags are present:
   - If -compile is present:
     - -arg is the output directory
     - The value of -compile is the directory to compile
