@@ -21,7 +21,7 @@ $ () {
     
 }
 ```
-creates an empty object. The following function adds two values:
+creates a no-op function. The following function adds two values:
 ```
 $ (left,right) {
     return: left + right
@@ -86,12 +86,12 @@ $ arg1,arg2 return: 4
 ```
 There are, however, some cases where these parenthesis are required:
 ```
-@ val = 5 //The parser assumes that val is a parameter, this can be fixed in two ways (I personally prefer the second):
+@ val = 5 //The parser assumes that val is a parameter, this can be fixed in two ways (I personally prefer the second)
 @ () val = 5
 @ {val = 5}
 ```
 
-Because of this, simply lambda functions may be written like so:
+Because of this, simple lambda functions may be written like so:
 ```
 $ (arg) return: arg + 1
 ```
