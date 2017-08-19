@@ -29,10 +29,10 @@ Escape | Meaning
 \n | the new line character
 \f | the form feed character
 \r | the carriage return character
-\" | the double quote character
-\' | the single quote character
-\\ | the backspace character
-> Note: any invalid escapes are simply read literally, so "\k" is the same as "\\k"
+\\" | the double quote character
+\\' | the single quote character
+\\\\ | the backslash character
+> Note: any invalid escapes are simply read literally, so "\\\\k" is the same as "\\k"
 
 Examples:
 ```
