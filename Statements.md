@@ -1,3 +1,7 @@
+[**<-- Back**](builtins)&nbsp;|&nbsp;[**Next -->**](control-flow)
+
+------------
+
 See [basic syntax](Basic-Syntax) for variable setting, variable getting, and invocation statements.
 
 ## Native Statement
