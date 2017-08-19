@@ -1,7 +1,7 @@
 ## System and Natives
 Name | Params | Action
 -|-|-
-import | module | Attempts to import the given module. Throws an [import error](significant fields#errors) on failure.
+import | module | Attempts to import the given module. Throws an [import error](standards#errors) on failure.
 importFrom | module,field | Attempts to import the given field from the given module. Throws an [import error](significant fields#errors) on failure.
 get | object,field | Attempts to get the given field from the given object. Returns void if no field exist.
 set | object,field,value | Attempts to set the given field on the given object, to the given value. Returns the given value.
