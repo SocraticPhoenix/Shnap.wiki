@@ -67,5 +67,5 @@ val += num
 
 println(val)
 println(math.abs(num))
-println(math.abs) //prints the function object returned associated with math.abs
+println(math.abs) //prints the function object associated with math.abs
 ```
