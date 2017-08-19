@@ -1,3 +1,7 @@
+[**<-- Back**](shell)&nbsp;|&nbsp;[**Next -->**](run-shnap)
+
+------------
+
 Shnap is an interpreted language, which means that:
 1. First, the code is parsed into an Abstract Syntax Tree
 2. Second, the code is executed
