@@ -1,3 +1,7 @@
+[**<-- Back**](control-flow)&nbsp;|&nbsp;[**Next -->**](standards)
+
+------------
+
 # Objects
 To create an object, open a scope block preceded by `#`, for example:
 ```
