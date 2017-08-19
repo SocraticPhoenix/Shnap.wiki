@@ -1,3 +1,7 @@
+[**<-- Back**](basic-syntax)&nbsp;|&nbsp;[**Next -->**](statements)
+
+------------
+
 ## System and Natives
 Name | Params | Action
 -|-|-
