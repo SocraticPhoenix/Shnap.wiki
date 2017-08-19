@@ -1,3 +1,7 @@
+[**<-- Back**](the-interpreter)&nbsp;|&nbsp;[**Next -->**](compilation)
+
+------------
+
 Shnap has a shell which is accessible through the [interpreter](the-interpreter).
 When using the shell:
 - Type statements to execute. The value of the last top-level statement on a line will be printed
