@@ -12,7 +12,7 @@ Scripts, or modules, are the top-level objects that are stored in a file. They c
 Functions are objects which can be [invoked](basic-syntax#invocation]. Their default string representation is `function[requiredParams,defaultParams]::<identity>` 
 
 # Array
-Arrays are [collections](standards#collections) which exist as an array of values in memory. They have the following functions:
+Arrays are [collections](standards#collection) which exist as an array of values in memory. They have the following functions:
 
 Function | Params | Action
 -|-|-
