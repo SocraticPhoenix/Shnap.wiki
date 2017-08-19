@@ -1,5 +1,5 @@
 Operator | Name | Arity | Precedence | Function
--|-|-|-
+-|-|-|-|-
 \- | negate | 1 | 100 | negate
 ! | logical not | 1 | 100 | not
 ~ | bitwise not | 1 | 100 | bnot
@@ -10,11 +10,11 @@ Operator | Name | Arity | Precedence | Function
 + | add | 2 | 85 | add
 - | subtract | 2 | 85 | subtract
 << | left shift | 2 | 80 | shiftLeft
->> | right shift | 2 | 80 | shiftRight
+\>\> | right shift | 2 | 80 | shiftRight
 <= | less than or equal | 2 | 75 | compareTo
->= | greater than or equal | 2 | 75 | compareTo
+\>= | greater than or equal | 2 | 75 | compareTo
 < | less than | 2 | 75 | compareTo
-> | greater than | 2 | 75 | compareTo
+\> | greater than | 2 | 75 | compareTo
 == | equals | 2 | 70 | compareTo or equals
 != | does not equal | 2 | 70 | compareTo or equals
 & | bitwise and | 2 | 65 | band
