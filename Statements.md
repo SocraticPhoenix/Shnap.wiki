@@ -26,7 +26,7 @@ normal: "this doesn't do much"
 ## Variable Flag Statement
 After a variable is created, it can be flagged to apply different behavior. There are three flags: noimport, private, and final. The flag statement has the syntax `<flag> <variableReference>`.
 - The noimport flag prevents the field from being imported as a builtin. It is only useful if the script is a builtin script.
-- The private flag has the same behavior as the noimport flag AND prevents the field from being imported with `importFrom`.
+- The private flag has the same behavior as the noimport flag AND prevents the field from being accessed outside of the script it is declared in
 - The final flag prevents the variable from being set after the flag is applied.
 
 Examples:
