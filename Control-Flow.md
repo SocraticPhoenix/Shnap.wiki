@@ -29,7 +29,7 @@ if(condition) name:{
 
 }
 ```
-The value in parenthesis is evaluated for [truthiness](standard#truthiness). If it is truthy, the block is run, otherwise execution moves to the next else block, until a block is run. The `else` block behaves like an `else if (true)` block. An if block may exist without else/else-if blocks, an if block does not require an `else` block, and the `else` block, if present, is the last block in an if block. Furthermore, the name of the block can be omitted. You can `break` or `continue` out of an if block by naming the block and using that name in the break/continue statement. However, unnamed `break` and `continue` statements will not break/continue and if block, but will instead break/continue the nearest loop.
+The value in parenthesis is evaluated for [truthiness](standards#truthiness). If it is truthy, the block is run, otherwise execution moves to the next else block, until a block is run. The `else` block behaves like an `else if (true)` block. An if block may exist without else/else-if blocks, an if block does not require an `else` block, and the `else` block, if present, is the last block in an if block. Furthermore, the name of the block can be omitted. You can `break` or `continue` out of an if block by naming the block and using that name in the break/continue statement. However, unnamed `break` and `continue` statements will not break/continue and if block, but will instead break/continue the nearest loop.
 
 Examples:
 
