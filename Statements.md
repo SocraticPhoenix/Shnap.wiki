@@ -1,4 +1,4 @@
-See [basic syntax](Basic Syntax) for variable setting, variable getting, and invocation statements.
+See [basic syntax](Basic_Syntax) for variable setting, variable getting, and invocation statements.
 
 ## Native Statement
 Shnap has a registry of native statements that are implemented in the interpreter rather than the standard library. The syntax to obtain a copy of one of these functions is `native::<name>`, where name is the name of the function. For example, the `print` function can be obtained like so: `native::sys.print`. Most, if not all, native functions are already set in the [standard library](https://github.com/ShnapLang/Shnap/blob/master/shnap_src/stdlib/natives/natives.shnap), and exist as [bultins](builtins), so you shouldn't have to use this statement. 
