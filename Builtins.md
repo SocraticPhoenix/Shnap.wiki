@@ -24,6 +24,7 @@ num | object | Attempts to convert the given object to a number, or, if unable, 
 str | object | Attempts to convert the given object to a string, or, if unable, returns void.
 bool | object | Attempts to convert the given object to a boolean, or, if unable, returns void.
 array | object | Attempts to convert the given object to an array, or, if unable, returns void.
+char | object| Attempts to convert the given object to a number, then to a character, or, if unable, returns void.
 newArray | length | Creates a new array with the given length.
 
 ## Errors
