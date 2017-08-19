@@ -1,3 +1,24 @@
+# Whitespace and Statement Separation
+Shnap has an incredibly flexible syntax, which is, in a large part, due to it's treatment of whitespace. Shnap treats all whitespace the same - it makes no distinction between spaces and tabs and newlines. Furthermore, the parser is pretty smart, so most of the time it understands what you're trying to do... but in the rare case that it doesn't, appending a `;` to the end of a statement will force the parser to stop reading it. For example, the one case I can think of where this treatment of whitespace is a problem is shown below:
+```
+variable = 5
+-value.someFunction()
+```
+One would expect the above to set `variable` to 5 and invoke `someFunction` on `-value`, but that is not the case. The Shnap parser greedily consumes operators, so it sees the `-` as a subtraction operator NOT a negation operator, thus resulting in the following parse:
+```
+variable = 5 - value.someFunction()
+```
+To prevent this, we can simply add a semicolon:
+```
+variable = 5;
+-value.someFunction()
+```
+Though, I'd personally prefer the following:
+```
+variable = 5
+value.negate().someFunction()
+```
+
 # Comments
 Shnap has two types of comments, line comments and multi-line comments. A comment may begin with `//` and continues to the end of the line, or it may begin with `/*` and continue until the next `*/`. The parser does not recognize comments as tokens - they are preprocessed out, which means the can be inserted between identifiers or in other places other languages wouldn't allow.
 
