@@ -7,7 +7,7 @@ When using the shell:
 
 Example:
 ```
-> 1+1
+>1 + 1
 Value: 2
 >&value = 2
 >&println(value)
