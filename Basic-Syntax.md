@@ -18,6 +18,10 @@ When a variable is set in a scope, one of two things happens:
 1. If the parent scope, or it's parent, etc. has a variable of the same name, the variable is set in that scope
 2. Otherwise, the variable is set in the current scope
 
+There are some predefined variables in any scope:
+1. `this` refers to the script or object the scope is within
+2. `thisFunc` refers to the function the scope is within
+
 When a variable is accessed in a scope, it attempts to get the variable from the current scope, then the parent scope, then it's parent, etc. If a variable could not be found, `void` is returned.
 
 #### Variable Pushing
@@ -33,7 +37,7 @@ println(value)
 This code will execute successfully, printing 1.
 
 ### Getting a variable
-The syntax for getting a
+The syntax for getting a is `<varname>` or `<object>.<varname>`.
 
 ### Setting a variable
 The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname> = <value>`. The value returned from this operation is <value>. Furthermore, any binary [operator](operators) can be placed directly before = to transform the expression to `<varname> = <varname> <op> <value>`. In this case, the value returned is <varname> <op> <value>.
