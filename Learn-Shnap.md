@@ -1,4 +1,5 @@
 ### [File Extensions](file-formats)
+### [Scripts](scripts)
 ### [Types](types)
 ### [Literal Values](literal-values)
 ### [Operators](operators)
