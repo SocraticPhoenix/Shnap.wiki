@@ -28,10 +28,11 @@ When a variable is accessed in a scope, it attempts to get the variable from the
 Variable names can start with any number of `^`'s, which is the variable pusher. The `^` character explicitly refers the variable to the parent scope of the current scope. That means it allows you to set variables in the parent scope from lower scopes, for example, consider the pseudo-code:
 ```
 condition = true
-if condition
+if condition {
     ^value = 1
-else
+} else {
     ^value = 2
+}
 println(value)
 ```
 This code will execute successfully, printing 1.
@@ -42,7 +43,7 @@ The syntax for getting a is `<varname>` or `<object>.<varname>`.
 ### Setting a variable
 The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname> = <value>`. The value returned from this operation is <value>. Furthermore, any binary [operator](operators) can be placed directly before = to transform the expression to `<varname> = <varname> <op> <value>`. In this case, the value returned is <varname> <op> <value>.
 
-#Examples:
+# Examples:
 ```
 fib = importFrom("math", "fib")
 math = import("math)
