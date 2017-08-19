@@ -1,3 +1,7 @@
+[**<-- Back**](types)&nbsp;|&nbsp;[**Next -->**](operators)
+
+------------
+
 ### Literal Values
 #### Numbers
 Shnap has two numbers types, integers and decimals. Both types have arbitrary precision. The precision of integers automatically increases or decreases based on operations, but decimals have their precisions estimated based on what operation is being applied, with a guaranteed precision of 32 decimal digits. A literal number is a sign (-, +, or nothing), followed by digits, optionally followed by a . and more digits, optional followed by e or E and a signed exponent, optionally followed by i or d. If a number is suffixed with i, it is converted to an integer, and if it is followed by d, it is converted to a decimal.
