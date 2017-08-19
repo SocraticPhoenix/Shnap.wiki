@@ -39,21 +39,22 @@ Flags:
 Interpreter flags:
 - If -shell is present, -arg, -compile, and -exec, and their related flags, will all be ignored, and the Shnap shell will start. If -shell is not present, -arg is required and:
 - <arg> is used differently depending on what flags are present:
- - If -compile is present:
-  - <file> is the output directory
-  - The value of -compile is the directory to compile
-  - The value of -archive will be the name of the resulting archive
-  - All path-related flags, and -debug, are ignored
- - If -exec is present OR -compile is not present
-  - If -exec is not present: <file> is a script name and the directory where the interpreter was invoked is added to the normal path, <file> is the script that will be executed
-  - If -exec is present: <file> is added to the normal path, and the value of -exec is a script name which will be executed
-  - All the files in the <natives> flag will be added to the natives path
-  - All the files in the <prelib> flag will be added to the prelib path
-  - All the files in the <builtin> flag will be added to the builtin path
-  - All the files in the <path> flag will be added to the normal path
+  - If -compile is present:
+    - <file> is the output directory
+    - The value of -compile is the directory to compile
+    - The value of -archive will be the name of the resulting archive
+    - All path-related flags, and -debug, are ignored
+  - If -exec is present OR -compile is not present
+    - If -exec is not present: <file> is a script name and the directory where the interpreter was invoked is added to the normal path, <file> is the script that will be executed
+    - If -exec is present: <file> is added to the normal path, and the value of -exec is a script name which will be executed
+    - All the files in the <natives> flag will be added to the natives path
+    - All the files in the <prelib> flag will be added to the prelib path
+    - All the files in the <builtin> flag will be added to the builtin path
+    - All the files in the <path> flag will be added to the normal path
 - If -reloadHome is present, the standard libraries will be re-extracted from the interpreter
+
 Script arguments:
 - Script arguments must come after all the interpreter arguments and flags
 - The start of script arguments is determined by one of two ways:
- - An unrecognized flag or argument will immediately trigger the start of script arguments
- - The -startScriptArgs flag will cause all following arguments to be interpreted  as script arguments
+  - An unrecognized flag will immediately trigger the start of script arguments
+  - The -startScriptArgs flag will cause all following arguments to be interpreted  as script arguments
