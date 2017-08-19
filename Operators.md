@@ -1,3 +1,7 @@
+[**<-- Back**](literal-values)&nbsp;|&nbsp;[**Next -->**](basic-syntax)
+
+------------
+
 Operator | Name | Arity | Precedence | Function
 -|-|-|-|-
 \- | negate | unary | 100 | negate
