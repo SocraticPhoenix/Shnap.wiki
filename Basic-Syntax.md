@@ -23,7 +23,7 @@ value.negate().someFunction()
 Shnap has two types of comments, line comments and multi-line comments. A comment may begin with `//` and continues to the end of the line, or it may begin with `/*` and continue until the next `*/`. The parser does not recognize comments as tokens - they are preprocessed out, which means the can be inserted between identifiers or in other places other languages wouldn't allow.
 
 # Invocation
-One core element of Shnap is invoking functions. The syntax for invocation is `<expression>(<params>)`. Since all functions are objects, the invocation succeeds if <expression> returns a function. There are many builtin functions, which an be seen [here](builtins), but some of the post important ones include `import`, `importFrom`, `print` and `println`.
+One core element of Shnap is invoking functions. The syntax for invocation is `<expression>(<args>)`. Since all functions are objects, the invocation succeeds if <expression> returns a function. There are many builtin functions, which an be seen [here](builtins), but some of the post important ones include `import`, `importFrom`, `print` and `println`. <args> is a comma separated list of arguments. An argument can be either <expression> or <varName>=<expression>. The first is a required argument, while the second is a default argument. All default arguments must come after all required arguments. 
 
 # Variables
 ### Scope
