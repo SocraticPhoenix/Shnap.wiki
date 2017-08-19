@@ -1,1 +1,1 @@
-[**Home**](home)&nbsp;|&nbsp;[**New Issue**](https://github.com/ShnapLang/Shnap/issues/new)&nbsp;|[**Contact Me**](contact-me)
+[**Home**](home)&nbsp;&nbsp;|&nbsp;&nbsp;[**New Issue**](https://github.com/ShnapLang/Shnap/issues/new)&nbsp;&nbsp;|&nbsp;&nbsp;[**Contact Me**](contact-me)
