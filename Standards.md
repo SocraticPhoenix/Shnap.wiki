@@ -8,6 +8,9 @@ asString | none | Converts the given object to a [native string](types#string)
 asBoolean | none | Converts the given object to a [native boolean](types#boolean)
 asArray | none | Converts the given object to a [native array](types#array)
 
+## Truthiness
+A value is considered truthy if it has an `asBool` method and that method successfully returns true. Otherwise it is falsey.
+
 ## Errors
 Hierarchical errors can be incredibly useful, but Shnap is classless, and thus does not have a type hierarchy. Furthermore, since Shnap is dynamic and classless, any object can be thrown. Therefore, by standard, only objects created from the builtin `error` function (or its derivatives) should be used for throwing. See [builtin errors](builtins#errors) for more information.
 
