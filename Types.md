@@ -9,7 +9,7 @@ Objects are the one true type. They are basically a map of fields. To implement 
 Scripts, or modules, are the top-level objects that are stored in a file. They can be imported with `native::sys.import`. Their default string representation is `script[<name>]::<identity>`
 
 # Functions
-Functions are objects which can be [invoked](basic-syntax#invocation]. Their default string representation is `function[requiredParams,defaultParams]::<identity>` 
+Functions are objects which can be [invoked](basic-syntax#invocation). Their default string representation is `function[requiredParams,defaultParams]::<identity>` 
 
 # Array
 Arrays are [collections](standards#collection) which exist as an array of values in memory. They have the following functions:
