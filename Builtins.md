@@ -2,11 +2,11 @@
 Name | Params | Action
 -|-|-
 import | module | Attempts to import the given module. Throws an [import error](standards#errors) on failure.
-importFrom | module,field | Attempts to import the given field from the given module. Throws an [import error](significant fields#errors) on failure.
+importFrom | module,field | Attempts to import the given field from the given module. Throws an [import error](standards#errors) on failure.
 get | object,field | Attempts to get the given field from the given object. Returns void if no field exist.
 set | object,field,value | Attempts to set the given field on the given object, to the given value. Returns the given value.
 del | object,field | Attempts to remove the given field from the given object. Returns void. 
-fields | object | Returns an [iterable](Significant Fields#iterable] of all the currently set fields on the given object.
+fields | object | Returns an [iterable](standards#iterable] of all the currently set fields on the given object.
 has | object,field,params=void | If params void, returns true if the given object has the given field. If params is null, returns true if the given object has the given field, and that field is a function. If params is a number, returns true if the given object has the given field, that field is a function, and the number of required parameters of that function is the same as params.
 hasFunction | object,field,params=null | returns `has(object, field, params)`
 paramCount | function | returns the number of parameters the given function has.
@@ -16,7 +16,7 @@ print | object | prints the given object to STDOUT
 println | object | prints the given object, plus a newline, to STDOUT
 printErr | object | prints the given object to STDERR
 printlnErr | object | prints the given object to STDERR
-sleep | millis | Sleeps the current thread for the given amount of milliseconds. Throws an [interrupted error](significant fields#errors] if interrupted.
+sleep | millis | Sleeps the current thread for the given amount of milliseconds. Throws an [interrupted error](standards#errors] if interrupted.
 ## Types
 Name | Params | Action
 -|-|-
@@ -29,7 +29,7 @@ newArray | length | Creates a new array with the given length.
 ## Errors
 Name | Params | Action
 -|-|-
-error | name,message,cause=null,parents=null | Returns an error object with the given name, message, cause, and parents. Cause should be null or another error object, parents should be a string [collection](significant fields#collection), and everything else should be a string. All error objects will automatically have "shnap.Error" added to their parents.
+error | name,message,cause=null,parents=null | Returns an error object with the given name, message, cause, and parents. Cause should be null or another error object, parents should be a string [collection](standards#collection), and everything else should be a string. All error objects will automatically have "shnap.Error" added to their parents.
 ioError | message,cause=null | Returns an error object with the name "shnap.IOError"
 fileNotFoundError | message,cause=null | returns an error object with the name "shnap.FileNotFoundError" and the parent "shnap.IOError"
 typeError | message,cause=null | Returns an error object with the name "shnap.TypeError"
