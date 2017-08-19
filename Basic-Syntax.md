@@ -1,16 +1,6 @@
 # Invocation
 One core element of Shnap is invoking functions. The syntax for invocation is `<expression>(<params>)`. Since all functions are objects, the invocation succeeds if <expression> returns a function. There are many builtin functions, which an be seen [here](builtins), but some of the post important ones include `import`, `importFrom`, `print` and `println`.
 
-Examples:
-```
-//Note that import DOES NOT modify any variables, but rather returns the requested module or field
-//See variable setting examples below for proper usage
-import("sys")
-importFrom("math", "fib")
-print("Hello, ")
-println(" World!")
-```
-
 # Variables
 ### Scope
 The Shnap scope rules are slightly complex... Every block of code has it's own scope, which has a parent scope (unless it is the top-level scope of a script or module). 
@@ -46,7 +36,7 @@ The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname
 # Examples:
 ```
 fib = importFrom("math", "fib")
-math = import("math)
+math = import("math")
 num = -52
 val = num + 22
 val += num
