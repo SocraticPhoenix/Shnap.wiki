@@ -1,3 +1,7 @@
+[**<-- Back**](run-shnap)&nbsp;|&nbsp;[**Next -->**](shell)
+
+------------
+
 Builds of the interpreter are available [here](https://github.com/ShnapLang/Shnap/releases)
 
 ## Shnap Environment
