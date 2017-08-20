@@ -2,7 +2,7 @@
 
 ------------
 
-Builds of the interpreter are available [here](https://github.com/ShnapLang/Shnap/releases)
+Builds of the interpreter are available [here](https://github.com/ShnapLang/Shnap/releases). An [online interpreter](tio.run/#shnap) is provided by [Dennis Mitchell](https://github.com/DennisMitchell).
 
 ## Shnap Environment
 Shnap has a home directory it uses to store the standard lib. This directory is defined by the environment variable SHNAP_HOME. If SHNAP_HOME is not set, the home directory defaults to `user home/.shnap`. The location of user home changes depending on the operating system, but, for example, on windows it is `C:/users/<username>`. If the shnap home directory does not exist, the interpreter will create it and extract the standard libraries to it.
