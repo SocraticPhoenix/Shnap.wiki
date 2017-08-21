@@ -1,4 +1,4 @@
-[**<-- Back**](standards)&nbsp;|&nbsp;[**Next -->**](learn-shnap)
+[**<-- Back**](standards)&nbsp;|&nbsp;[**Next -->**](learn-shnap#standard-lib)
 
 -----------------------------------
 
