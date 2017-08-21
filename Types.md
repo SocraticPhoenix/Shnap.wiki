@@ -40,7 +40,7 @@ len | none | returns the length of the string.
 iterator | none | returns an iterator for the string.
 
 # Number
-All number types implement every [operator](operators). The only difference between them is their string representations.
+All number types implement every [operator](operators). The only difference between them is their string representations. Note that `x/0` produces `void`.
 
 ### Integer
 An integer number, represented in a string as the number itself.
@@ -54,5 +54,8 @@ A integer unicode codepoint, represented in a string by the character itself.
 ### Boolean
 An integer valued 0 or 1, represented in a string as `true` or `false`
 
+### Bounded Types
+By default, integer and decimal numbers have arbitrary precision. However, any number type can be converted to a static precision of `integer-32 bits`, `integer-64 bits` or `decimal-64 bits with the appropriate [builtins](builtins#types).
+
 # Absent
-Their are two absent types, `null` and `void`
+Their are two absent types, `null` and `void`.
