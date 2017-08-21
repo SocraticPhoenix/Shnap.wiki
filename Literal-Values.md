@@ -59,3 +59,13 @@ Booleans are represented literally as `true` and `false`. They function as numbe
 
 ### Absent values
 Null is represented literally as `null` and void is represented literally as `void`. These objects are known as "absent values". Every instance of `null` is the same object, and every instance of `void` is the same object. The difference between null and void is this: null represents a valid query, but an absent value, and void represents an invalid query. For example, referencing a variable that does not exist returns `void`, whereas calling a function that exists, with the proper parameters, may return `null`. Additionally, a function may return `void` if it does not have a return statement.
+
+### Arrays
+Array literals are represented as a `[` followed by a comma-separated list of values, followed by a `]`. You can also create arrays with any size (which are populated with `null`) with the `newArray` [builtin](builtins).
+
+Examples:
+```
+[1, 2, 3]
+[1 + 2, 4, null]
+newArray(10)
+```
