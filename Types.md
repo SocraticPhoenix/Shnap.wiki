@@ -26,6 +26,7 @@ append | object | adds the given value to the end of the array, expanding the ar
 get | index | returns the element at the given index.
 set | index,object | sets the element at the given index to the given object.
 len | none | returns the length of the array.
+resize | size | resizes the array, either truncating the end or adding nulls (depending on whether the new size is less than or greater than the current size). Returns the array.
 contains | object | returns true if the array contains the given object, using == as a check.
 iterator | none | returns an iterator for the array.
 
