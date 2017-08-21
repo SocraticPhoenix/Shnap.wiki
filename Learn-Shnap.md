@@ -9,5 +9,6 @@
 ### [Control Flow](control-flow)
 ### [Objects and Functions](objects,-functions,-and-object-generators)
 ### [Standards](standards)
+### [Java Interface](Java-Interface)
 ### [Standard Lib](https://github.com/ShnapLang/Shnap/tree/master/shnap_src/stdlib)
 ### [Examples](https://github.com/ShnapLang/Shnap/tree/master/shnap_src/examples)
