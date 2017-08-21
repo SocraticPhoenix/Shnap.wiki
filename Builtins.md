@@ -29,6 +29,9 @@ str | object | Attempts to convert the given object to a string, or, if unable, 
 bool | object | Attempts to convert the given object to a boolean, or, if unable, returns void.
 array | object | Attempts to convert the given object to an array, or, if unable, returns void.
 char | object| Attempts to convert the given object to a number, then to a character, or, if unable, returns void.
+int32 | object | Attempts to convert the given object to a 32-bit integer, or, if unable, returns void.
+int64 | object | Attempts to convert the given object to a 64-bit integer, or, if unable, returns void.
+float64 | object | Attempts to convert the given object to a 64-bit decimal, or, if unable, returns void.
 newArray | length | Creates a new array with the given length.
 
 ## Errors
@@ -40,6 +43,10 @@ fileNotFoundError | message,cause=null | returns an error object with the name "
 typeError | message,cause=null | Returns an error object with the name "shnap.TypeError"
 returnTypeError | message,cause=null | Returns an error object with the name "shnap.ReturnTypeError" and the parent "shnap.TypeError"
 importError | message,cause=null | Returns an error object with the name "shnap.ImportError"
+invocationError | message,cause=null | Returns an error object with the name "shnap.InvocationError"
+parameterError | message,cause=null | Returns an error object with the name "shnap.ParameterError" and the parent "shnap.InvocationError"
+parameterSizeError | message,cause=null | Returns an error object with the name "shnap.ParameterSizeError" and the parents ["shnap.InvocationError", "shnap.ParameterError"]
+parameterMismatchError | message,cause=null | Returns an error object with the name "shnap.ParameterMismatchError" and the parents ["shnap.InvocationError", "shnap.ParameterError"]
 
 ## Iterables
 Name | Params | Action
@@ -50,3 +57,9 @@ iterableStr | iterable | Returns the string representation of an iterable value.
 iterator | hasNext, next | Returns an iterator with the given hasNext function and the given next function
 isIterator | object | returns true if the given object has the functions `next` and `hasNext`, both with 0 required arguments.
 isIterable | object | returns true if the given object has the function `iterator` or `isIterator` returns true
+
+## Java Interface
+Name | Params | Action
+-|-|-
+javaClass | name | Returns an object representing the given java class.
+javaArray | arr,component="java.lang.Object" | Returns an object representing a java array, with the given component type, populated with the given values.
