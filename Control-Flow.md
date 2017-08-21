@@ -22,6 +22,17 @@ println(things) //prints void (variable is absent from this scope)
 println(more) //prints "more" (variable was pushed to this scope)
 ```
 
+## Try-Catch Block
+The try-catch block runs the `try` block, and, if something is thrown, passes the error to the `catch block`. It's syntax looks like this:
+```
+try name:{ 
+
+} catch ex name2{
+
+}
+```
+The name of the blocks can be omitted. You can `break` or `continue` out of a try-catch block by naming the block and using that name in the break/continue statement. However, unnamed `break` and `continue` statements will not break/continue and if block, but will instead break/continue the nearest loop
+
 ## If Block
 The if block is a simple branching block, it's syntax looks like this:
 ```
@@ -33,7 +44,7 @@ if(condition) name:{
 
 }
 ```
-The value in parenthesis is evaluated for [truthiness](standards#truthiness). If it is truthy, the block is run, otherwise execution moves to the next else block, until a block is run. The `else` block behaves like an `else if (true)` block. An if block may exist without else/else-if blocks, an if block does not require an `else` block, and the `else` block, if present, is the last block in an if block. Furthermore, the name of the block can be omitted. You can `break` or `continue` out of an if block by naming the block and using that name in the break/continue statement. However, unnamed `break` and `continue` statements will not break/continue and if block, but will instead break/continue the nearest loop.
+The value in parenthesis is evaluated for [truthiness](standards#truthiness). If it is truthy, the block is run, otherwise execution moves to the next else block, until a block is run. The `else` block behaves like an `else if (true)` block. An if block may exist without else/else-if blocks, an if block does not require an `else` block, and the `else` block, if present, is the last block in an if block. Furthermore, the name of the blocks can be omitted. You can `break` or `continue` out of an if block by naming the block and using that name in the break/continue statement. However, unnamed `break` and `continue` statements will not break/continue and if block, but will instead break/continue the nearest loop.
 
 Examples:
 
@@ -89,7 +100,7 @@ This can be used to create a ternary-operator-like if-block, since if-blocks ret
 value = if (someCondition) 5 else 3
 otherValue = if condition 5 else 3 //I don't like this syntax as much, but that's personal preference, and it's still valid...
 ```
-Other than these general omissions, the variable name in the for block can be omitted, in which case it defaults to "it", for example, all the following are valid
+Other than these general omissions, the variable name in the for and try-catch blocks may be omitted, in which case it defaults to "it", for example, all the following are valid
 ```
 for (range(10)) {
     println(it)
@@ -98,4 +109,13 @@ for (range(10)) {
 for (range(10)) println(it)
 
 for range(10) println(it)
+
+try {
+
+} catch {
+
+}
+
+try println(10) catch println(it)
+
 ```
