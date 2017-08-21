@@ -1,4 +1,4 @@
-[**<-- Back**](objects,-functions,-and-object-generators)&nbsp;|&nbsp;[**Next -->**](learn-shnap)
+[**<-- Back**](objects,-functions,-and-object-generators)&nbsp;|&nbsp;[**Next -->**](java-interface)
 
 ------------
 
