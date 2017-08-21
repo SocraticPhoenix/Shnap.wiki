@@ -55,11 +55,68 @@ println(value)
 ```
 This code will execute successfully, printing 1.
 
+### Variable Localizing
+After any (or no) `^`'s, a variable name can start with a single `:`. The `:` explicitly refers the variable to the current scope. For example:
+```
+:val = 2
+{
+    :val = 3
+    {
+        :val = 4
+        {
+            println(:val)
+            println(^^^val)
+            println(^^val)
+            println(^val)
+        }
+    }
+}
+```
+Prints:
+```
+void
+2
+3
+4
+```
+
 ### Getting a variable
 The syntax for getting a is `<varname>` or `<object>.<varname>`.
 
 ### Setting a variable
-The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname> = <value>`. The value returned from this operation is `<value>`. Furthermore, any binary [operator](operators) can be placed directly before `=` to transform the expression to `<varname> = <varname> <op> <value>`. In this case, the value returned is `<varname> <op> <value>`.
+The syntax for setting a variable is `<object>.<varname> = <value>` or `<varname> = <value>`. The value returned from this operation is `<value>`. Furthermore, any binary [operator](operators) can be placed directly before `=` to transform the expression to `<varname> = <varname> <op> <value>`. In this case, the value returned is `<varname> <op> <value>`. Finally, if you are using `=` assignment (and not operator assignment), you can create a resolvable variable by prepending a `?` to the value. A resolvable variable has it's value resolved whenever it is accessed. For example:
+```
+val = 0
+ref1 = ? val
+ref2 = ref1
+ref3 = val
+
+for k : range(3) {
+    val = k
+    println(val)
+    println(ref1)
+    println(ref2)
+    println(ref3)
+    println()
+}
+```
+Prints:
+```
+0
+0
+0
+0
+
+1
+1
+1
+0
+
+2
+2
+2
+0
+```
 
 # Examples:
 ```
