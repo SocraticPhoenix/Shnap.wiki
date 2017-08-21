@@ -13,6 +13,9 @@ asBoolean | none | Converts the given object to a [native boolean](types#boolean
 asArray | none | Converts the given object to a [native array](types#array)
 asJava | none | Converts the given object to a [java type](java-interface)
 
+## Hash Codes
+For use in hash maps and other similar utilities, most objects should implement a no-arg `hashCode` function which returns a bounded integer (e.g. [`int32`](builtins#types) or ['int64`](builtins#types)).
+
 ## Truthiness
 A value is considered truthy if it has an `asBool` method and that method successfully returns true. Otherwise it is falsey.
 
