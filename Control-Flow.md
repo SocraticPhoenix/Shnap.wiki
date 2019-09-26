@@ -27,7 +27,7 @@ The try-catch block runs the `try` block, and, if something is thrown, passes th
 ```
 try name:{ 
 
-} catch ex name2{
+} catch ex name2:{
 
 }
 ```
